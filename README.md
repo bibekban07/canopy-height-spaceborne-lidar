@@ -25,9 +25,9 @@ canopy-height-spaceborne-lidar/
 |-- results/                             # Output tables, validation matrices, and publication figures
 |-- run_all.R                            # One-click runner executing scripts 01-05 in isolated environments
 |-- .gitignore
-`-- README.md
+`-- README.md```
 
-Demonstration Data Note
+##Demonstration Data Note
 The CSV files in data/ are representative demonstration subsets sampled across Southern Illinois. They allow immediate execution and functional verification of the complete modeling and validation pipeline on standard workstations without requiring multi-gigabyte spatial raster downloads.
 
 Note: Outputs produced from the demonstration CSV files in data/ are intended strictly to verify pipeline execution and reproducibility of modeling steps (with fixed seed = 42 and Table S1 predictor sets). They will differ numerically from the full-study metrics reported in the manuscript (Tables 3–5 and Figures 3–4, S2), which were generated using the complete Greater Shawnee National Forest predictor stacks and ALS rasters.
@@ -37,10 +37,10 @@ Regional wall-to-wall multi-spectral satellite stacks (Landsat 8, Sentinel-1 SAR
 Reproduction Instructions
 Open R or RStudio with the working directory set to the project root (canopy-height-spaceborne-lidar).
 
-Option 1: One-Click Run (Scripts 01–05)
-R
+###Option 1: One-Click Run (Scripts 01–05)
+```R
 source("run_all.R")
-Option 2: Run Individual Scripts
+###Option 2: Run Individual Scripts
 R
 source("scripts/01_semivariogram_spatial_blocks.R")
 source("scripts/02_master_fusion_and_four_tier_validation.R")
