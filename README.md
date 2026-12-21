@@ -27,10 +27,12 @@ canopy-height-spaceborne-lidar/
 
 ---
 
-## Demonstration Data Note
-The CSV files in data/ are representative demonstration subsets sampled across Southern Illinois. They allow immediate execution and functional verification of the complete modeling and validation pipeline on standard workstations without requiring multi-gigabyte spatial raster downloads.
+## DemonstratioThe CSV files in data/ are representative demonstration subsets sampled across Southern Illinois. They allow immediate execution and functional verification of the complete modeling and validation pipeline on standard workstations without requiring multi-gigabyte spatial raster downloads.
 
-Regional wall-to-wall multi-spectral satellite stacks (Landsat 8, Sentinel-1 SAR, Sentinel-2 Red-Edge, Topography) and continuous Airborne Laser Scanning (ALS) canopy height models are permanently archived under institutional repositories upon final publication.
+Note: Outputs produced from the 5,000-row demonstration CSV files in data/ are intended strictly to verify pipeline execution and reproducibility of modeling steps (with fixed seed = 42 and Table S1 predictor sets). They will differ numerically from the full-study metrics reported in the manuscript (Tables 3–5 and Figures 3–4, S2), which were generated using the complete Greater Shawnee National Forest predictor stacks and ALS rasters.
+
+Regional wall-to-wall multi-spectral satellite stacks (Landsat 8, Sentinel-1 SAR, Sentinel-2 Red-Edge, Topography) and continuous Airborne Laser Scanning (ALS) canopy height models required for 06_als_wall_to_wall_nlcd_masked_reference.R are omitted due to repository storage limits and permanently archived under institutional repositories upon final publication.n Data Note
+
 
 ---
 
