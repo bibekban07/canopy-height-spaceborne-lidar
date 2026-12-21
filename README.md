@@ -27,7 +27,8 @@ canopy-height-spaceborne-lidar/
 
 ---
 
-## DemonstratioThe CSV files in data/ are representative demonstration subsets sampled across Southern Illinois. They allow immediate execution and functional verification of the complete modeling and validation pipeline on standard workstations without requiring multi-gigabyte spatial raster downloads.
+## Demonstration Data Note
+The CSV files in data/ are representative demonstration subsets sampled across Southern Illinois. They allow immediate execution and functional verification of the complete modeling and validation pipeline on standard workstations without requiring multi-gigabyte spatial raster downloads.
 
 Note: Outputs produced from the 5,000-row demonstration CSV files in data/ are intended strictly to verify pipeline execution and reproducibility of modeling steps (with fixed seed = 42 and Table S1 predictor sets). They will differ numerically from the full-study metrics reported in the manuscript (Tables 3–5 and Figures 3–4, S2), which were generated using the complete Greater Shawnee National Forest predictor stacks and ALS rasters.
 
