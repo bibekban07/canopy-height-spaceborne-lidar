@@ -1,3 +1,0 @@
-Evaluation_Type,Target,N_Points,R2,RMSE,rRMSE,MAE,Bias,Remarks
-ALS_Point_Holdout,Top Canopy (H_top),1647,0.1632,4.97,20.51,3.82,0.24,ALS Point Track Holdout (Wall-to-wall raster grids omitted due to repository storage limits)
-ALS_Point_Holdout,Mean Canopy (H_mean),1647,0.2334,3.73,25.49,2.97,-1.18,ALS Point Track Holdout (Wall-to-wall raster grids omitted due to repository storage limits)
