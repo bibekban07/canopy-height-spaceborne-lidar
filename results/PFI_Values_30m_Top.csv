@@ -1,0 +1,16 @@
+Variable,Importance,Category
+landsat8_green,4.1451,Optical (Landsat)
+landsat8_red,4.0084,Optical (Landsat)
+sentinel2_ndre,3.4096,Red-Edge (Sentinel-2)
+landsat8_blue,3.2619,Optical (Landsat)
+sentinel2_rervi,2.7667,Red-Edge (Sentinel-2)
+landsat8_swir2,2.7214,Optical (Landsat)
+sentinel2_red,2.0577,Red-Edge (Sentinel-2)
+canopy_cover_pct,1.9728,Baseline Control
+sentinel1_vh_backscatter,1.127,Radar (Sentinel-1)
+topo_elevation,1.0969,Topography
+sentinel1_vv_backscatter,1.0587,Radar (Sentinel-1)
+topo_slope,1.0209,Topography
+sensor_origin,0.5866,Baseline Control
+topo_eastness,0.5569,Topography
+topo_northness,0.4275,Topography

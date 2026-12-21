@@ -1,0 +1,17 @@
+Target,Algorithm,Validation_Tier,R2,RMSE,rRMSE,MAE,Bias
+Top Canopy (H_top),RF,Tier_1_Random,0.1847,5.2,21.58,4.08,0.13
+Top Canopy (H_top),XGBoost,Tier_1_Random,0.1233,5.51,22.89,4.31,0.33
+Top Canopy (H_top),RF,Tier_2_Spatial_Block,0.1768,5.11,21.25,4.02,0.51
+Top Canopy (H_top),XGBoost,Tier_2_Spatial_Block,0.0943,5.53,23.02,4.36,0.57
+Top Canopy (H_top),RF,Tier_3_Holdout_15m,0.0366,4.8,18.65,3.71,-0.7
+Top Canopy (H_top),XGBoost,Tier_3_Holdout_15m,0.0596,5,19.46,3.95,-0.56
+Top Canopy (H_top),RF,Tier_4_Holdout_0.001deg,0.0766,5,20.29,3.9,-0.11
+Top Canopy (H_top),XGBoost,Tier_4_Holdout_0.001deg,0.053,5.45,22.13,4.29,0.06
+Mean Canopy (H_mean),RF,Tier_1_Random,0.2975,4.09,31.29,3.27,0.1
+Mean Canopy (H_mean),XGBoost,Tier_1_Random,0.2311,4.33,33.17,3.46,0.13
+Mean Canopy (H_mean),RF,Tier_2_Spatial_Block,0.2821,4.03,30.87,3.26,0.37
+Mean Canopy (H_mean),XGBoost,Tier_2_Spatial_Block,0.2162,4.27,32.76,3.42,0.39
+Mean Canopy (H_mean),RF,Tier_3_Holdout_15m,0.0854,3.93,26.81,3.11,-0.56
+Mean Canopy (H_mean),XGBoost,Tier_3_Holdout_15m,0.093,4.14,28.26,3.42,-0.43
+Mean Canopy (H_mean),RF,Tier_4_Holdout_0.001deg,0.2178,3.86,28.24,3.04,-0.16
+Mean Canopy (H_mean),XGBoost,Tier_4_Holdout_0.001deg,0.1685,4.1,30.04,3.3,-0.12

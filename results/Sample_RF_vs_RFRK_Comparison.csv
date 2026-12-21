@@ -1,0 +1,9 @@
+Target,Validation,Model,N_Points,R2,RMSE,rRMSE,MAE,Bias
+Top Canopy (H_top),Internal_Tier1_Random,RF,1000,0.1847,5.2,21.58,4.08,0.13
+Top Canopy (H_top),Internal_Tier1_Random,RFRK,1000,0.2636,4.96,20.58,3.79,0.25
+Top Canopy (H_top),External_ALS_Points,RF,1647,0.1632,4.97,20.51,3.82,0.24
+Top Canopy (H_top),External_ALS_Points,RFRK,1647,0.076,5.93,24.44,4.48,0.2
+Mean Canopy (H_mean),Internal_Tier1_Random,RF,1000,0.2975,4.09,31.29,3.27,0.1
+Mean Canopy (H_mean),Internal_Tier1_Random,RFRK,1000,0.3477,3.94,30.14,3.15,0.14
+Mean Canopy (H_mean),External_ALS_Points,RF,1647,0.2334,3.73,25.49,2.97,-1.18
+Mean Canopy (H_mean),External_ALS_Points,RFRK,1647,0.1505,4.42,30.25,3.4,-1.47
